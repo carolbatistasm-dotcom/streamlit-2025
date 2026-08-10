@@ -1,44 +1,24 @@
-# 💰 Streamlit 2025
+# Personal Finance Dashboard
 
-Projeto desenvolvido durante meus estudos de **Streamlit** através do curso do **Téo Me Why**, disponível no YouTube.
+Interactive personal finance application developed with Python and Streamlit for exploring and visualizing financial data.
 
-O objetivo deste projeto é aprender, na prática, como construir aplicações web interativas utilizando Python e Streamlit.
+## Overview
 
----
+The application allows financial data to be imported and explored through interactive visualizations and summaries.
 
-## 🚀 Sobre o projeto
+## What I Practiced
 
-Este projeto consiste em uma aplicação de organização e visualização de dados financeiros.
+- Data manipulation with Pandas
+- Data cleaning and transformation
+- Interactive dashboards
+- Data visualization
+- Working with CSV files
+- Building web applications with Streamlit
 
-A aplicação permite:
+## Technologies
 
-- 📂 Fazer upload de arquivos CSV;
-- 📊 Visualizar os dados financeiros;
-- 🏦 Analisar os valores por instituição;
-- 📈 Visualizar gráficos de evolução dos dados;
-- 📊 Comparar os valores através de gráficos de barras.
+Python · Pandas · Streamlit · Matplotlib
 
----
+## Context
 
-## 🛠️ Tecnologias utilizadas
-
-- Python 3.13.5
-- Streamlit
-- Pandas
-- Git
-- GitHub
-- Conda
-
----
-
-## 📁 Estrutura do projeto
-
-```text
-streamlit-2025/
-│
-├── .gitignore
-├── .vscode/
-│   └── settings.json
-│
-└── streamlit-2025-main/
-    └── main.py
+This project was developed during my practical studies of Python and Streamlit, with the goal of applying data analysis concepts in an interactive application.
